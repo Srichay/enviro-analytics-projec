@@ -1,0 +1,16 @@
+{
+  "name": "Enviro Analytics Dashboard",
+  "short_name": "EnviroAnalytics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2196f3",
+  "description": "Air and vehicle emission alerts",
+  "icons": [
+    {
+      "src": "/static/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

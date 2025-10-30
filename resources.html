@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Resources{% endblock %}
+{% block content %}
+<h2>Resources</h2>
+<ul>
+    <li><a href="https://www.kaggle.com/datasets">Kaggle Datasets</a></li>
+    <li><a href="https://www.data.gov.in/dataset-group-name/Air%20Quality">India Air Quality Open Data</a></li>
+    <li><a href="https://catboost.ai/">CatBoost Documentation</a></li>
+</ul>
+<a href="{{ url_for('index') }}">Back</a>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Home - Enviro Analytics{% endblock %}
+{% block content %}
+<h1>Welcome to Enviro Analytics Dashboard</h1>
+{% if session.user %}
+  <p>Logged in as: {{ session.user }} | <a href="{{ url_for('logout') }}">Logout</a></p>
+{% else %}
+  <a href="{{ url_for('login') }}">Login</a>
+{% endif %}
+<ul>
+    <li><a href="{{ url_for('aqi') }}">Predict AQI</a></li>
+    <li><a href="{{ url_for('vehicle_emission') }}">Predict Vehicle Emission</a></li>
+    <li><a href="{{ url_for('profile') }}">User Profile / Alerts Setup</a></li>
+    <li><a href="{{ url_for('alerts') }}">Alert Center</a></li>
+    <li><a href="{{ url_for('graphs') }}">Graphs</a></li>
+    <li><a href="{{ url_for('resources') }}">Resources</a></li>
+</ul>
+{% endblock %}

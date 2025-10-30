@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Profile{% endblock %}
+{% block content %}
+<h2>Profile & Notification Preferences</h2>
+<form method="post">
+    Phone: <input name="phone" value="{{ phone }}"><br>
+    Email: <input name="email" type="email" value="{{ email }}"><br>
+    Certificate Start: <input name="cert_start" type="date" value="{{ cert_start }}"><br>
+    Certificate Expiry: <input name="cert_expiry" type="date" value="{{ cert_expiry }}"><br>
+    <label><input type="checkbox" name="notify_cert_expiry" {% if notify_cert_expiry %}checked{% endif %}> Cert expiry alerts</label><br>
+    <label><input type="checkbox" name="notify_aqi" {% if notify_aqi %}checked{% endif %}> AQI alerts</label><br>
+    <button type="submit">Save & Register</button>
+</form>
+<a href="{{ url_for('index') }}">Back</a>
+{% endblock %}
